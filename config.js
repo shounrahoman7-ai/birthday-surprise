@@ -1,6 +1,6 @@
 const CONFIG = {
   name: "Mihika",
-  password: "1234",
+  password: "2434",
   title: "Happy Birthday",
   signature: "With lots of good wishes ❤️"
 };
